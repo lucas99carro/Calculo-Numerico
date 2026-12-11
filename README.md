@@ -5,7 +5,7 @@ Departamento de Engenharia Mecânica
 Disciplina: Cálculo Numérico Aplicado
 Professor: Rafael Gabler Gontijo
 Aluno: Lucas Alves da Fonseca
-
+Curso: Engenharia Química
 ## Sobre
 
 Neste repositório estão os programas que fiz na disciplina. Muitos problemas de engenharia não têm solução analítica, ou têm uma que é trabalhosa demais, e aí entram os métodos numéricos. Mesmo quando existe solução exata ela é útil, porque serve para conferir se o programa está certo antes de usar o método em um caso mais difícil.
